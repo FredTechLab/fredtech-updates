@@ -1,14 +1,13 @@
 {
-    "ultima_version":  "2.4.0",
-    "url_descarga":  "https://github.com/FredTechLab/fredtech-updates/raw/main/FredTechLab_2.4.0.zip",
-    "fecha":  "2026-11-12",
+    "ultima_version":  "2.5.0",
+    "url_descarga":  "https://github.com/FredTechLab/fredtech-updates/raw/main/MulluTaller_2.5.0.zip",
+    "fecha":  "2026-12-15",
     "notas":  [
-                  "Código QR en la orden y el comprobante: el cliente ve el estado de su reparación desde el celular",
-                  "Etiqueta con código de barras para pegar en el equipo (50x30, 60x40 y 100x50 mm) y apertura de la orden con el lector",
-                  "Recordatorios por WhatsApp a clientes que no retiran su equipo",
-                  "Los avisos de WhatsApp incluyen el enlace de consulta",
-                  "Logo nítido en el inicio de sesión y el menú"
+                  "Nuevo nombre: Mullu Taller",
+                  "Mejoras de seguridad",
+                  "Facturacion SRI con RUC de proveedor"
               ],
     "obligatoria":  false,
-    "sha256":  "857d24f05853ac2f97e61e21061ad5a95cbd2c2a23c6d3cebbd784e5c561a3c7"
+    "sha256":  "a5d1b311f694659457d98d261b27fabaa856732086eb97502cdb35bd0e5766e0",
+    "firma":  "9S1nSJmIqcSe+8Rx9dLZJ0hAozE4bsF2UJfotcK4q91414zfasGSEkY4DxlqSXr5M77P2nmYba9qP8IsmXadxA=="
 }
