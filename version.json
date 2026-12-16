@@ -1,13 +1,12 @@
 {
-    "ultima_version":  "2.5.0",
-    "url_descarga":  "https://github.com/FredTechLab/fredtech-updates/raw/main/MulluTaller_2.5.0.zip",
-    "fecha":  "2026-12-15",
+    "ultima_version":  "2.5.1",
+    "url_descarga":  "https://github.com/FredTechLab/fredtech-updates/raw/main/MulluTaller_2.5.1.zip",
+    "fecha":  "2026-12-16",
     "notas":  [
-                  "Nuevo nombre: Mullu Taller",
-                  "Mejoras de seguridad",
-                  "Facturacion SRI con RUC de proveedor"
+                  "N° de comprobante en pagos",
+                  "Aviso de comprobante repetido"
               ],
     "obligatoria":  false,
-    "sha256":  "a5d1b311f694659457d98d261b27fabaa856732086eb97502cdb35bd0e5766e0",
-    "firma":  "9S1nSJmIqcSe+8Rx9dLZJ0hAozE4bsF2UJfotcK4q91414zfasGSEkY4DxlqSXr5M77P2nmYba9qP8IsmXadxA=="
+    "sha256":  "bf09d142aefa43af93f34f9f806fb5c896c01fdef4fba06fade6e7d6bcb2e328",
+    "firma":  "YmUgEzcooBR6GxAtoAjo0pTiVBGD+IYrOtFhvq+SU3hJU9Md2TlzEjya6VMKVJsIrAn9nuXVXNVlQsYTo0eeZQ=="
 }
