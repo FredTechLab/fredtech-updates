@@ -1,12 +1,13 @@
 {
-    "ultima_version":  "2.5.1",
-    "url_descarga":  "https://github.com/FredTechLab/fredtech-updates/raw/main/MulluTaller_2.5.1.zip",
-    "fecha":  "2026-12-16",
+    "ultima_version":  "2.5.2",
+    "url_descarga":  "https://github.com/FredTechLab/fredtech-updates/raw/main/MulluTaller_2.5.2.zip",
+    "fecha":  "2026-12-28",
     "notas":  [
-                  "N° de comprobante en pagos",
-                  "Aviso de comprobante repetido"
+                  "Correcciones en saldos y montos con centavos",
+                  "Mejoras en citas, tablero, comprobantes y reportes",
+                  "Respaldos y actualizaciones más seguros"
               ],
     "obligatoria":  false,
-    "sha256":  "bf09d142aefa43af93f34f9f806fb5c896c01fdef4fba06fade6e7d6bcb2e328",
-    "firma":  "YmUgEzcooBR6GxAtoAjo0pTiVBGD+IYrOtFhvq+SU3hJU9Md2TlzEjya6VMKVJsIrAn9nuXVXNVlQsYTo0eeZQ=="
+    "sha256":  "f826d45cee4623c4358ea0320b2784b5d4ebb1aaafcf0705cb2db6202858e0e7",
+    "firma":  "8N8xhQcfXUh9A7xhEEtHSPuIRBLdyLhygYlc+yNJX3ymO3h/2v6XuA6GHC+p90fglPQBolYaIotnsWZblCm2rQ=="
 }
