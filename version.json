@@ -1,13 +1,13 @@
 {
-    "ultima_version":  "2.5.2",
-    "url_descarga":  "https://github.com/FredTechLab/fredtech-updates/raw/main/MulluTaller_2.5.2.zip",
-    "fecha":  "2026-12-28",
+    "ultima_version":  "2.6.0",
+    "url_descarga":  "https://github.com/FredTechLab/fredtech-updates/raw/main/MulluTaller_2.6.0.zip",
+    "fecha":  "2026-12-29",
     "notas":  [
-                  "Correcciones en saldos y montos con centavos",
-                  "Mejoras en citas, tablero, comprobantes y reportes",
-                  "Respaldos y actualizaciones más seguros"
+                  "Respaldo automático en tu nube: OneDrive, Google Drive o Dropbox",
+                  "Recupera tus datos al instalar en una PC nueva",
+                  "Correcciones en Nueva orden y en la ventana de licencia"
               ],
     "obligatoria":  false,
-    "sha256":  "f826d45cee4623c4358ea0320b2784b5d4ebb1aaafcf0705cb2db6202858e0e7",
-    "firma":  "8N8xhQcfXUh9A7xhEEtHSPuIRBLdyLhygYlc+yNJX3ymO3h/2v6XuA6GHC+p90fglPQBolYaIotnsWZblCm2rQ=="
+    "sha256":  "2f76320ab830e6016c3503f1db65c55d1d98c74919f5b956af7c912e28a20ee8",
+    "firma":  "Ajy5ZbVZa77XlPg7QaOJQJupxmuWArUWpRi51h/tQcf/RRlMwIqpriJk4RgnbnqDqiCiY3rn+ChoDVkYeYglNQ=="
 }
